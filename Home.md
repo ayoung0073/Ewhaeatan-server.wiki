@@ -1,6 +1,8 @@
 ![image](https://user-images.githubusercontent.com/69340410/109016893-f720fa80-76f9-11eb-8635-2f237c8cfad1.png)
 
 ### BASE URL
+🔗 https://ewha-plate.herokuapp.com
+### SERVICE URL
 🔗 https://ewhaeatan.vercel.app/
 <br>
 ### ⚒ 사용 기술 및 개발 환경
