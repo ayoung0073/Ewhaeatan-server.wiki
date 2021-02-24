@@ -1,7 +1,7 @@
 |Method|Path|Description|
 |------|------|-------|
 |POST|/random|랜덤 맛집 추천
-
+---
 ![image](https://user-images.githubusercontent.com/69340410/105575548-c6bf0700-5daf-11eb-924c-5eabf2c231dd.jpg)
 ## Request
 - 요청 Header
