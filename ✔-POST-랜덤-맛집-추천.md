@@ -10,8 +10,7 @@
     "Content-Type": "application/json"
 }
 ```
-- 요청 Body
-
+- 요청 Body (**❗❗ 원하지 않는 카테고리 데이터 요청 ❗❗**)
 ```json
 {
     "categories":["일식", "중식"],
