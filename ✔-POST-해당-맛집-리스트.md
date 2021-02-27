@@ -1,6 +1,6 @@
 |Method|Path|Description|
 |------|------|-------|
-|POST|/list/all|전체 맛집 리스트
+|POST|/list|해당 맛집 리스트
 
 <img src="https://user-images.githubusercontent.com/69340410/109389479-2a5cc700-7950-11eb-9758-da907eb92567.png" height="685" width="395">
 
